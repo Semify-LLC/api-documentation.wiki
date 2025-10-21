@@ -4,10 +4,10 @@ Welcome! This wiki organizes the onboarding workflow for partners integrating wi
 
 Quick start sequence:
 1. Authenticate (get Bearer token)
-2. Create Account (Accounts v2)
-3. Attach Service Plan (Products)
-4. Create/Link Campaigns
-5. Estimate keyword budgets & add keywords
+2. Estimate keyword budgets & add keywords
+3. Create Account (Accounts v2)
+4. Attach Service Plan (Products)
+5. Create/Link Campaigns
 6. Pull reports & set up IAM entries
 7. Apply error handling and follow best practices
 
