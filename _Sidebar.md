@@ -3,12 +3,12 @@
 
 - [Home](https://github.com/Semify-LLC/api-documentation/wiki/Home)
 - [Authentication](https://github.com/Semify-LLC/api-documentation/wiki/Authentication)
+- [Keyword Research & Management](https://github.com/Semify-LLC/api-documentation/wiki/Keywords)
 - Accounts
   - [Create & Attributes](https://github.com/Semify-LLC/api-documentation/wiki/Accounts)
   - [Retrieval Endpoints](https://github.com/Semify-LLC/api-documentation/wiki/Accounts-Getters)
 - [Campaigns](https://github.com/Semify-LLC/api-documentation/wiki/Campaigns)
 - [Products / Service Plans](https://github.com/Semify-LLC/api-documentation/wiki/Products)
-- [Keyword Research & Management](https://github.com/Semify-LLC/api-documentation/wiki/Keywords)
 - [Reports & Data Retrieval](https://github.com/Semify-LLC/api-documentation/wiki/Reports)
 - [Password Locker (IAM Credentials)](https://github.com/Semify-LLC/api-documentation/wiki/IAM)
 - [Error Handling](https://github.com/Semify-LLC/api-documentation/wiki/Error-Handling)
