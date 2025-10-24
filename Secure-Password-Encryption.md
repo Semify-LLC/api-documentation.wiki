@@ -25,7 +25,7 @@ The Semify API supports secure password encryption using a hybrid RSA + AES appr
 ## API Endpoints
 
 ### Get Public Key
-- **Endpoint**: `GET /api/v1/accounts/iam/public-key`
+- **Endpoint**: `GET /api/v1/accounts/iam/key`
 - **Description**: Retrieves the current RSA public key for encryption
 - **Response**: Public key in PEM format
 - **Rate Limit**: 100 requests per hour per client
@@ -82,7 +82,7 @@ const payload = {
 ### Get Public Key Request
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
-     "https://uat.services.semify.com/api/v1/accounts/iam/public-key"
+     "https://uat.services.semify.com/api/v1/accounts/iam/key"
 ```
 
 ### Get Public Key Response
@@ -169,7 +169,7 @@ curl -X POST \
 #### 1. Key Retrieval
 ```javascript
 async function getPublicKey() {
-    const response = await fetch('https://uat.services.semify.com/api/v1/accounts/iam/public-key', {
+    const response = await fetch('https://uat.services.semify.com/api/v1/accounts/iam/key', {
         headers: {
             'Authorization': `Bearer ${token}`
         }
@@ -258,17 +258,6 @@ async function submitEncryptedPassword(encryptedData, clientId) {
 4. **Expired timestamp rejection**
 5. **Malformed payload handling**
 
-## Support
 
-For technical support or questions about password encryption:
-- **Email**: developers@semify.com
-- **Documentation**: https://developers.semify.com
-- **Status Page**: https://status.semify.com
 
-## Changelog
 
-### Version 1.0 (2024-01-15)
-- Initial release with RSA + AES hybrid encryption
-- Support for public key distribution
-- Rate limiting and validation
-- Comprehensive error handling
