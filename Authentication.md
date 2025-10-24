@@ -2,7 +2,7 @@
 
 All API calls require a Bearer JWT token.
 
-Base URL: `https://developers.semify.com/`
+Base URL: `https://uat.services.semify.com/` (Sandbox) or `https://services.semify.com/` (Production)
 
 Login
 - POST /api/v1/authentication/login
