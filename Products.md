@@ -36,7 +36,7 @@ All endpoints require Authorization with Bearer JWT token.
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/products/plans/campaigns/26939/accounts/1"
+     "https://uat.services.semify.com/api/v1/products/plans/campaigns/26939/accounts/1"
 ```
 
 ### Attach Service Plan to Campaign
@@ -49,7 +49,7 @@ curl -X POST \
        "campaign_id": 54321,
        "service_plan_id": 3012
      }' \
-     "https://developers.semify.com/api/v1/products/plans/campaigns"
+     "https://uat.services.semify.com/api/v1/products/plans/campaigns"
 ```
 
 ## Sample Responses
