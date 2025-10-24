@@ -35,14 +35,14 @@ All endpoints require Authorization with Bearer JWT token.
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/campaigns"
+     "https://uat.services.semify.com/api/v1/campaigns"
 ```
 
 ### Get Campaign Notes
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v2/campaigns/notes?campaign_id=12345"
+     "https://uat.services.semify.com/api/v2/campaigns/notes?campaign_id=12345"
 ```
 
 ### Update Campaign Notes
@@ -55,7 +55,7 @@ curl -X PUT \
        "writer_instructions": "Focus on local SEO and content marketing",
        "additional_instructions": "Include industry-specific keywords and maintain a professional tone"
      }' \
-     "https://developers.semify.com/api/v2/campaigns/notes"
+     "https://uat.services.semify.com/api/v2/campaigns/notes"
 ```
 
 ## Sample Response
