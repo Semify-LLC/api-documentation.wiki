@@ -124,7 +124,6 @@ curl -X POST \
 - **Reseller Ownership**: The reseller owns the account_id and the top-level campaign_id
 - **Service Plan Validation**: Validate product availability for your reseller account before attachment
 - **Campaign Association**: Service plans are attached to specific campaigns within accounts
-- **Billing Integration**: Service plans include billing intervals and pricing information
 - **Error Handling**: Check response messages for attachment success or failure
 
 ## Recommendations
