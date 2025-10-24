@@ -11,6 +11,7 @@
 - [Products / Service Plans](https://github.com/Semify-LLC/api-documentation/wiki/Products)
 - [Reports & Data Retrieval](https://github.com/Semify-LLC/api-documentation/wiki/Reports)
 - [Password Locker (IAM Credentials)](https://github.com/Semify-LLC/api-documentation/wiki/IAM)
+- [Secure Password Encryption](https://github.com/Semify-LLC/api-documentation/wiki/Secure-Password-Encryption)
 - [Error Handling](https://github.com/Semify-LLC/api-documentation/wiki/Error-Handling)
 - [Integration Best Practices](https://github.com/Semify-LLC/api-documentation/wiki/Best-Practices)
 - [Complete Integration Example](https://github.com/Semify-LLC/api-documentation/wiki/Integration-Example)
