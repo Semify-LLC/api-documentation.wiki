@@ -228,7 +228,6 @@ curl -H "Authorization: Bearer $TOKEN" \
 ## Important Notes
 
 - **Date Format**: Use YYYY-MM-DD format for date parameters
-- **Pagination**: All reports support pagination for large datasets
 - **Rate Limiting**: Be mindful of API rate limits when scheduling frequent pulls
 - **Data Freshness**: SERP data is collected every 5 days, so keyword reports may not show daily changes
 - **Error Handling**: Check response messages and error flags for proper error handling
