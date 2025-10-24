@@ -54,49 +54,49 @@ All endpoints require Authorization with Bearer JWT token.
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/keywords/accounts/12345/campaigns/67890"
+     "https://uat.services.semify.com/api/v1/reports/keywords/accounts/12345/campaigns/67890"
 ```
 
 ### Get Google Analytics Traffic Reports
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/google/analytics/traffic/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
+     "https://uat.services.semify.com/api/v1/reports/google/analytics/traffic/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
 ```
 
 ### Get Workflow Reports
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/workflows/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
+     "https://uat.services.semify.com/api/v1/reports/workflows/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
 ```
 
 ### Get Backlink Reports
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/backlinks/accounts/12345/campaigns/67890"
+     "https://uat.services.semify.com/api/v1/reports/backlinks/accounts/12345/campaigns/67890"
 ```
 
 ### Get Lost Backlink Reports
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/backlinks/lost/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
+     "https://uat.services.semify.com/api/v1/reports/backlinks/lost/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
 ```
 
 ### Get Referring Backlink Reports
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/backlinks/referring/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
+     "https://uat.services.semify.com/api/v1/reports/backlinks/referring/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
 ```
 
 ### Get Semify-Provisioned Backlink Reports
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/reports/backlinks/provisioned/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
+     "https://uat.services.semify.com/api/v1/reports/backlinks/provisioned/accounts/12345/campaigns/67890/date_from/2024-01-01/date_to/2024-01-31"
 ```
 
 ## Sample Responses
