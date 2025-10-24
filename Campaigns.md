@@ -6,56 +6,43 @@ All endpoints require Authorization with Bearer JWT token.
 
 ## Available Endpoints
 
-### List All Campaigns
+### List All Accounts and Top-Level Campaigns
 - **Endpoint**: GET /api/v1/campaigns
-- **Description**: Returns list of campaigns under reseller scope
+- **Description**: Retrieves all campaigns linked to a reseller, the payload will also return the account id for each campaign
+- **Purpose**: Use this data to get all campaigns associated with each account
 - **Headers**: `Authorization: Bearer <TOKEN>`
 
-### List Campaigns for Specific Account
-- **Endpoint**: GET /api/v2/accounts/{account_id}/campaigns
-- **Description**: Returns campaigns associated with a specific account
+### Get Campaign Notes
+- **Endpoint**: GET /api/v2/campaigns/notes
+- **Description**: Retrieve campaign notes for a specific campaign
 - **Parameters**: 
-  - `account_id` (integer): The account ID to retrieve campaigns for
+  - `campaign_id` (integer): The ID of the campaign (required query parameter)
+- **Headers**: `Authorization: Bearer <TOKEN>`
 
-### Get Specific Campaign Details
-- **Endpoint**: GET /api/v1/campaigns/{campaign_id}
-- **Description**: Returns detailed information for a specific campaign
-- **Parameters**:
-  - `campaign_id` (integer): The campaign ID to retrieve details for
+### Update Campaign Notes
+- **Endpoint**: PUT /api/v2/campaigns/notes
+- **Description**: Update campaign notes for a specific campaign
+- **Required Fields**:
+  - `campaign_id` (integer): The ID of the campaign
+  - `writer_instructions` (string): Instructions for the writer
+  - `additional_instructions` (string): Additional instructions for the writer
+- **Headers**: `Authorization: Bearer <TOKEN>`
 
-### Campaign Notes Management
-- **Get Notes**: GET /api/v2/campaigns/notes
-- **Update Notes**: PUT /api/v2/campaigns/notes
-- **Description**: Manage notes and metadata associated with campaigns
 
 ## Example Requests
 
-### List All Campaigns
+### List All Accounts and Top-Level Campaigns
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
      "https://developers.semify.com/api/v1/campaigns"
 ```
 
-### Get Campaign Details
-```bash
-curl -H "Authorization: Bearer $TOKEN" \
-     -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v1/campaigns/12345"
-```
-
-### List Account Campaigns
-```bash
-curl -H "Authorization: Bearer $TOKEN" \
-     -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v2/accounts/67890/campaigns"
-```
-
 ### Get Campaign Notes
 ```bash
 curl -H "Authorization: Bearer $TOKEN" \
      -H "Content-Type: application/json" \
-     "https://developers.semify.com/api/v2/campaigns/notes"
+     "https://developers.semify.com/api/v2/campaigns/notes?campaign_id=12345"
 ```
 
 ### Update Campaign Notes
@@ -65,7 +52,8 @@ curl -X PUT \
      -H "Content-Type: application/json" \
      -d '{
        "campaign_id": 12345,
-       "notes": "Updated campaign notes - client requested changes to SEO strategy"
+       "writer_instructions": "Focus on local SEO and content marketing",
+       "additional_instructions": "Include industry-specific keywords and maintain a professional tone"
      }' \
      "https://developers.semify.com/api/v2/campaigns/notes"
 ```
@@ -76,17 +64,23 @@ curl -X PUT \
 {
   "data": [
     {
-      "campaign_id": 12345,
-      "account_id": 67890,
-      "campaign_name": "Acme Business SEO Campaign",
-      "status": "active",
-      "created_date": "2024-01-15T10:30:00Z",
-      "website_url": "https://www.acmebusiness.com",
-      "target_location": "United States",
-      "notes": "High priority campaign for Q1"
+      "campaign_start_date": "2024-07-06T19:09:14Z",
+      "ppc_monthly_budget_invoice_status": 0,
+      "campaign_id": 1234567,
+      "account_id": 9654321,
+      "campaign_stage_id": 5,
+      "campaign_end_date": "2029-07-06T19:09:14Z",
+      "ppc_monthly_budget": 0,
+      "discount": 0,
+      "decline_gmb": 0,
+      "campaign_name": "semify.com",
+      "decline_reviews": 0,
+      "campaign_stage_name": "Closed/Won",
+      "decline_blog": 0,
+      "status": 1
     }
   ],
-  "messages": ["Campaigns retrieved successfully"],
+  "messages": ["Campaigns successfully retrieved."],
   "error": false,
   "pagination": {
     "totalPages": 1,
@@ -98,49 +92,64 @@ curl -X PUT \
 }
 ```
 
-## Campaign Notes Response
+## Campaign Notes Responses
 
-### Get Notes Response
+### Get Campaign Notes Response
 ```json
 {
-  "data": [
-    {
-      "campaign_id": 12345,
-      "notes": "Initial campaign setup completed. Client approved SEO strategy.",
-      "updated_date": "2024-01-15T10:30:00Z",
-      "created_date": "2024-01-15T09:00:00Z"
-    }
+  "error": false,
+  "messages": [
+    "Campaign notes retrieved successfully"
   ],
-  "messages": ["Campaign notes retrieved successfully"],
-  "error": false
+  "pagination": {},
+  "data": {
+    "campaign_id": 12345,
+    "writer_instructions": "Focus on local SEO and content marketing",
+    "additional_instructions": "Include industry-specific keywords and maintain a professional tone",
+    "created_at": "2024-03-15T10:30:00Z",
+    "updated_at": "2024-03-15T10:30:00Z"
+  }
 }
 ```
 
-### Update Notes Response
+### Update Campaign Notes Response
 ```json
 {
+  "error": false,
+  "messages": [
+    "Campaign notes updated successfully"
+  ],
+  "pagination": {},
   "data": {
     "campaign_id": 12345,
-    "notes": "Updated campaign notes - client requested changes to SEO strategy",
-    "updated_date": "2024-01-16T14:20:00Z"
-  },
-  "messages": ["Campaign notes updated successfully"],
-  "error": false
+    "writer_instructions": "Focus on local SEO and content marketing",
+    "additional_instructions": "Include industry-specific keywords and maintain a professional tone",
+    "created_at": "2024-03-15T10:30:00Z",
+    "updated_at": "2024-03-15T10:30:00Z"
+  }
 }
 ```
 
 ## Important Notes
 
-- **Campaign Creation**: Campaign creation is often returned when creating an account; use the returned `campaign_id` for subsequent operations
-- **Top-Level Campaign**: The campaign with `camp_stage_id` of 5 is the top-level campaign ID that gets automatically assigned to the account during account creation
-- **Multiple Campaigns**: You can have many campaign IDs associated with any account, but the top-level campaign ID (camp_stage_id = 5) serves as the primary campaign for the account
-- **Campaign Notes**: Campaigns can have notes and other metadata — check the `notes` endpoints for adding/updating campaign notes
-- **Account Association**: Each campaign is associated with a specific account and inherits account-level settings
-- **Status Tracking**: Monitor campaign status to ensure proper service delivery
+- **Campaign Stage ID**: The `campaign_stage_id` field indicates the campaign stage (1-5), where 5 represents "Closed/Won" status
+- **Campaign Stages**: Available stages include "Cold", "Warm", "Proposal", "Neg/Review", and "Closed/Won"
+- **Account Association**: Each campaign is linked to a specific account via the `account_id` field
+- **Campaign Status**: The `status` field indicates if the campaign is active (1) or inactive (0)
+- **PPC Budget**: Campaigns can have PPC monthly budgets and invoice status tracking
+- **Service Declines**: Campaigns track decline settings for GMB, reviews, and blog services
+- **Campaign Notes**: Use the notes endpoints to manage writer instructions and additional instructions for campaigns
+- **Query Parameters**: Campaign notes GET endpoint requires `campaign_id` as a query parameter
+- **Required Fields**: Campaign notes PUT endpoint requires `campaign_id`, `writer_instructions`, and `additional_instructions`
 
 ## Recommendations
 
-- Store campaign IDs from account creation responses for future reference
-- Use campaign notes to track important milestones or client communications
+- Use the campaigns endpoint to discover all accounts and their campaigns in your system
+- Store account and campaign IDs for future reference and operations
 - Implement proper error handling for campaign retrieval operations
-- Consider pagination when dealing with large numbers of campaigns
+- Consider pagination when dealing with large numbers of accounts and campaigns
+- Use the returned data to build account and campaign management interfaces
+- **Campaign Notes Management**: Use campaign notes to provide clear instructions for content writers
+- **Notes Best Practices**: Keep writer instructions concise and specific to campaign goals
+- **Regular Updates**: Update campaign notes as project requirements evolve
+- **Validation**: Ensure all required fields are provided when updating campaign notes
