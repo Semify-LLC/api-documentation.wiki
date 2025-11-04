@@ -8,7 +8,7 @@
 
 **Authentication:** Required - Bearer Token (JWT)
 
-**Base URL:** `https://dev2.services.semify.com/api/v1/keywords/budget/estimate`
+**Base URL:** `https://uat.services.semify.com/api/v1/keywords/budget/estimate` or `https://services.semify.com/api/v1/keywords/budget/estimate`
 
 ---
 
