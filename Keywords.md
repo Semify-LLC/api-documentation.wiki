@@ -28,7 +28,7 @@
 | `seeds` | array | `[]` | Seed keywords for analysis (array of strings) |
 | `market` | string | `"us"` | Country/locale code (e.g., "us", "uk", "ca") |
 | `language` | string | `"en"` | Language code (e.g., "en", "es", "fr") |
-| `max_keywords` | integer | `50` | Maximum number of keywords to return (1-50) |
+| `max_keywords` | integer | `25` | Maximum number of keywords to return (1-25) |
 
 ### Request Example
 
