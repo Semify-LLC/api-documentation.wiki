@@ -69,6 +69,7 @@
         "traffic_cost": "47.17",
         "competition": "0.680",
         "number_of_results": "41500000",
+        "search_intent": "commercial",
         "monthly_trends": ["0.24", "0.20", "0.16", "0.11", "0.67", "0.67", "0.82", "0.55", "0.67", "0.82", "1.00", "1.00"],
         "current_trend": 1.0,
         "trend_summary": {
@@ -125,6 +126,25 @@
   "error": false
 }
 ```
+
+---
+
+## Search Intent
+
+The API returns search intent classification for each keyword, indicating the primary user intent behind the search query. This data is provided by SEMrush and helps identify the type of content or action users are seeking.
+
+### Search Intent Values
+
+The API returns one of four search intent classifications:
+
+| Value | Description | Use Case |
+|-------|-------------|----------|
+| `commercial` | User is researching products/services with commercial intent | Keywords like "best [product]", "compare [service]", "top [product] reviews" |
+| `informational` | User is seeking information or answers | Keywords like "what is", "how to", "why does", "guide to" |
+| `navigational` | User is looking for a specific website or brand | Keywords like brand names, specific website names, or "login [brand]" |
+| `transactional` | User is ready to make a purchase or complete an action | Keywords like "buy [product]", "order [service]", "[product] for sale" |
+
+**Note:** Search intent is determined by SEMrush's algorithm based on search query patterns and SERP analysis. If search intent data is not available for a keyword, the field will be an empty string.
 
 ---
 
@@ -382,6 +402,7 @@ if (incremental_traffic_opportunity > 0) {
 | `traffic_cost` | string | Traffic cost estimate |
 | `competition` | string | Competition level (0.0-1.0) |
 | `number_of_results` | string | Total search results |
+| `search_intent` | string | Search intent classification from SEMrush (see Search Intent Values below) |
 | `monthly_trends` | array | Array of 12 monthly trend values |
 | `current_trend` | number | Most recent trend value |
 | `trend_summary` | object | Trend analysis summary |
