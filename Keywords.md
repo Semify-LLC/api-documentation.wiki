@@ -753,7 +753,7 @@ Step 8: Calculate CPA
 
 ---
 
-**Last Updated:** November 4 2025  
+**Last Updated:** November 6 2025  
 **API Version:** v1  
 **Endpoint:** `/api/v1/keywords/budget/estimate`
 
