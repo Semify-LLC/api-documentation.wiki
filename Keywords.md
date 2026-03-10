@@ -24,7 +24,6 @@
 
 | Field | Type | Default | Description |
 |-------|------|---------|-------------|
-| `categories` | array | `[]` | Business categories for filtering (array of strings) |
 | `seeds` | array | `[]` | Seed keywords for analysis (array of strings) |
 | `market` | string | `"us"` | Country/locale code (e.g., "us", "uk", "ca") |
 | `language` | string | `"en"` | Language code (e.g., "en", "es", "fr") |
@@ -34,12 +33,11 @@
 
 ```json
 {
-  "url": "https://www.example.com",
-  "categories": ["digital marketing", "seo services"],
-  "seeds": ["best seo", "digital marketing agency"],
-  "market": "us",
-  "language": "en",
-  "max_keywords": 25
+"url": "https://www.morganhvac.net/",
+"seeds": ["hvac service","air conditioning","air conditioning repair"],
+"market": "us",
+"language": "en",
+"max_keywords": "5"
 }
 ```
 
@@ -51,79 +49,467 @@
 
 ```json
 {
-  "data": {
-    "url": "https://www.example.com",
-    "market": "us",
-    "language": "en",
-    "total_keywords": 5,
-    "keywords": [
-      {
-        "keyword": "duct cleaning near me",
-        "monthly_searches": "60500",
-        "cpc": "9.93",
-        "position": "24",
-        "previous_position": "24",
-        "position_difference": "0",
-        "url": "https://www.example.com/residential/duct-cleaning/",
-        "traffic": "28.37",
-        "traffic_cost": "47.17",
-        "competition": "0.680",
-        "number_of_results": "41500000",
-        "search_intent": "commercial",
-        "monthly_trends": ["0.24", "0.20", "0.16", "0.11", "0.67", "0.67", "0.82", "0.55", "0.67", "0.82", "1.00", "1.00"],
-        "current_trend": 1.0,
-        "trend_summary": {
-          "direction": "accelerating",
-          "strength": "Very High",
-          "category": "exploding",
-          "description": "Explosive growth - high opportunity",
-          "average_trend": 0.5758333333333333,
-          "trend_strength": 0.89,
-          "peak_month": 1.0,
-          "lowest_month": 0.11
+    "data": {
+        "language": "en",
+        "debug_info": {},
+        "market": "us",
+        "estimated_budget": {
+            "average_cpc": "13.79",
+            "estimated_quarterly_budget": "37.39",
+            "average_competition": "0.371",
+            "total_traffic_cost": "35.61",
+            "estimated_monthly_budget": "12.46",
+            "total_monthly_searches": "493840",
+            "estimated_yearly_budget": "149.56",
+            "total_keywords": 8
         },
-        "budget_estimate": {
-          "monthly_budget": "400.00",
-          "quarterly_budget": "1200.00",
-          "yearly_budget": "4800.00",
-          "cost_per_acquisition": "0.03",
-          "value_score": 5,
-          "value_description": "Premium Value",
-          "recommendation": "Premium opportunity - high budget with strong upward trend",
-          "incremental_traffic_metrics": {
-            "current_traffic": "338.80",
-            "position_1_traffic_opportunity": "13818.20",
-            "incremental_traffic_opportunity": "13479.40",
-            "incremental_traffic_cost": "133850.44",
-            "current_position_ctr": "0.56%",
-            "position_1_ctr": "22.84%"
-          }
-        }
-      }
-    ],
-    "estimated_budget": {
-      "total_keywords": 5,
-      "total_monthly_searches": "60830",
-      "average_cpc": "9.29",
-      "total_traffic_cost": "60.73",
-      "estimated_monthly_budget": "21.26",
-      "estimated_quarterly_budget": "63.77",
-      "estimated_yearly_budget": "255.07",
-      "average_competition": "0.484"
+        "total_keywords": 8,
+        "url": "https://www.morganhvac.net/",
+        "keywords": [
+            {
+                "traffic_cost": "20.10",
+                "budget_estimate": {
+                    "yearly_budget": "4800.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "30682.80",
+                        "current_traffic": "151.20",
+                        "position_1_traffic_opportunity": "30834.00",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "0.11%",
+                        "incremental_traffic_cost": "283509.07"
+                    },
+                    "monthly_budget": "400.00",
+                    "cost_per_acquisition": "0.01",
+                    "value_description": "Premium Value",
+                    "recommendation": "Premium opportunity - high budget with strong upward trend",
+                    "quarterly_budget": "1200.00",
+                    "value_score": 5
+                },
+                "monthly_searches": "135000",
+                "keyword": "air duct cleaning near me",
+                "url": "https://www.morganhvac.net/residential/duct-cleaning/",
+                "previous_position": "39",
+                "traffic": "13.15",
+                "position": "39",
+                "monthly_trends": [
+                    "0.45",
+                    "0.54",
+                    "0.54",
+                    "0.45",
+                    "0.54",
+                    "0.67",
+                    "0.82",
+                    "0.82",
+                    "0.82",
+                    "0.82",
+                    "1.00",
+                    "0.82"
+                ],
+                "search_intent": "transactional",
+                "competition": "0.520",
+                "cpc": "9.24",
+                "position_difference": "0",
+                "trend_summary": {
+                    "lowest_month": 0.45,
+                    "trend_strength": 0.55,
+                    "peak_month": 1.0,
+                    "description": "Explosive growth - high opportunity",
+                    "category": "exploding",
+                    "direction": "accelerating",
+                    "strength": "Moderate",
+                    "average_trend": 0.6908333333333334
+                },
+                "number_of_results": "0",
+                "current_trend": 0.82
+            },
+            {
+                "traffic_cost": "11.49",
+                "budget_estimate": {
+                    "yearly_budget": "4800.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "16818.72",
+                        "current_traffic": "82.88",
+                        "position_1_traffic_opportunity": "16901.60",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "0.11%",
+                        "incremental_traffic_cost": "161964.27"
+                    },
+                    "monthly_budget": "400.00",
+                    "cost_per_acquisition": "0.02",
+                    "value_description": "Premium Value",
+                    "recommendation": "Premium opportunity - high budget with strong upward trend",
+                    "quarterly_budget": "1200.00",
+                    "value_score": 5
+                },
+                "monthly_searches": "74000",
+                "keyword": "air duct cleaning services near me",
+                "url": "https://www.morganhvac.net/residential/duct-cleaning/",
+                "previous_position": "38",
+                "traffic": "7.23",
+                "position": "38",
+                "monthly_trends": [
+                    "0.01",
+                    "0.54",
+                    "0.54",
+                    "0.36",
+                    "0.44",
+                    "0.44",
+                    "0.67",
+                    "0.67",
+                    "0.67",
+                    "0.81",
+                    "0.81",
+                    "1.00"
+                ],
+                "search_intent": "transactional",
+                "competition": "0.340",
+                "cpc": "9.63",
+                "position_difference": "0",
+                "trend_summary": {
+                    "lowest_month": 0.01,
+                    "trend_strength": 0.99,
+                    "peak_month": 1.0,
+                    "description": "Explosive growth - high opportunity",
+                    "category": "exploding",
+                    "direction": "accelerating",
+                    "strength": "Very High",
+                    "average_trend": 0.5800000000000001
+                },
+                "number_of_results": "61600000",
+                "current_trend": 1.0
+            },
+            {
+                "traffic_cost": "1.79",
+                "budget_estimate": {
+                    "yearly_budget": "300.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "0.00",
+                        "current_traffic": "20.56",
+                        "position_1_traffic_opportunity": "20.56",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "22.84%",
+                        "incremental_traffic_cost": "0.00"
+                    },
+                    "monthly_budget": "25.00",
+                    "cost_per_acquisition": "0.28",
+                    "value_description": "Moderate Value",
+                    "recommendation": "Low-budget keyword - minimal investment for testing",
+                    "quarterly_budget": "75.00",
+                    "value_score": 3
+                },
+                "monthly_searches": "90",
+                "keyword": "morgans heating and air",
+                "url": "https://www.morganhvac.net/",
+                "previous_position": "1",
+                "traffic": "1.64",
+                "position": "1",
+                "monthly_trends": [
+                    "0.42",
+                    "0.53",
+                    "0.34",
+                    "0.34",
+                    "0.42",
+                    "0.53",
+                    "0.65",
+                    "1.00",
+                    "0.00",
+                    "0.00",
+                    "0.00",
+                    "0.00"
+                ],
+                "search_intent": "commercial",
+                "competition": "0.280",
+                "cpc": "6.70",
+                "position_difference": "0",
+                "trend_summary": {
+                    "lowest_month": 0.0,
+                    "trend_strength": 1.0,
+                    "peak_month": 1.0,
+                    "description": "Stable search volume - reliable",
+                    "category": "stable",
+                    "direction": "decelerating",
+                    "strength": "Very High",
+                    "average_trend": 0.35250000000000004
+                },
+                "number_of_results": "218000",
+                "current_trend": 0.0
+            },
+            {
+                "traffic_cost": "2.23",
+                "budget_estimate": {
+                    "yearly_budget": "4800.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "1500.05",
+                        "current_traffic": "7.39",
+                        "position_1_traffic_opportunity": "1507.44",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "0.11%",
+                        "incremental_traffic_cost": "15480.50"
+                    },
+                    "monthly_budget": "400.00",
+                    "cost_per_acquisition": "0.27",
+                    "value_description": "Premium Value",
+                    "recommendation": "Premium opportunity - high budget with strong upward trend",
+                    "quarterly_budget": "1200.00",
+                    "value_score": 5
+                },
+                "monthly_searches": "6600",
+                "keyword": "hvac duct cleaning",
+                "url": "https://www.morganhvac.net/residential/duct-cleaning/",
+                "previous_position": "41",
+                "traffic": "1.31",
+                "position": "31",
+                "monthly_trends": [
+                    "0.44",
+                    "0.36",
+                    "0.44",
+                    "0.81",
+                    "0.36",
+                    "0.66",
+                    "0.81",
+                    "1.00",
+                    "0.81",
+                    "0.66",
+                    "0.66",
+                    "0.66"
+                ],
+                "search_intent": "commercial",
+                "competition": "0.680",
+                "cpc": "10.32",
+                "position_difference": "10",
+                "trend_summary": {
+                    "lowest_month": 0.36,
+                    "trend_strength": 0.64,
+                    "peak_month": 1.0,
+                    "description": "Strong upward trend - good opportunity",
+                    "category": "rising",
+                    "direction": "accelerating",
+                    "strength": "High",
+                    "average_trend": 0.6391666666666667
+                },
+                "number_of_results": "0",
+                "current_trend": 0.66
+            },
+            {
+                "traffic_cost": "0.00",
+                "budget_estimate": {
+                    "yearly_budget": "300.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "6.65",
+                        "current_traffic": "4.78",
+                        "position_1_traffic_opportunity": "11.42",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "9.55%",
+                        "incremental_traffic_cost": "18.27"
+                    },
+                    "monthly_budget": "25.00",
+                    "cost_per_acquisition": "3.76",
+                    "value_description": "Budget-Friendly",
+                    "recommendation": "Low-budget keyword - minimal investment for testing",
+                    "quarterly_budget": "75.00",
+                    "value_score": 2
+                },
+                "monthly_searches": "50",
+                "keyword": "ac repair paint lick ky",
+                "url": "https://www.morganhvac.net/city/paint-lick-ky/",
+                "previous_position": "3",
+                "traffic": "0.98",
+                "position": "3",
+                "monthly_trends": [
+                    "0.33",
+                    "0.77",
+                    "0.77",
+                    "1.00",
+                    "0.55",
+                    "0.77",
+                    "0.55"
+                ],
+                "search_intent": "informational",
+                "competition": "0.000",
+                "cpc": "0.00",
+                "position_difference": "0",
+                "trend_summary": {
+                    "lowest_month": 0.33,
+                    "trend_strength": 0.6699999999999999,
+                    "peak_month": 1.0,
+                    "description": "Moderate growth - steady opportunity",
+                    "category": "growing",
+                    "direction": "accelerating",
+                    "strength": "High",
+                    "average_trend": 0.677142857142857
+                },
+                "number_of_results": "188000",
+                "current_trend": 0.55
+            },
+            {
+                "budget_estimate": {
+                    "yearly_budget": "4800.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "30834.00",
+                        "current_traffic": "0.00",
+                        "position_1_traffic_opportunity": "30834.00",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "0.00%",
+                        "incremental_traffic_cost": "816484.32"
+                    },
+                    "monthly_budget": "400.00",
+                    "cost_per_acquisition": "0.01",
+                    "value_description": "Premium Value",
+                    "recommendation": "Premium opportunity - high budget with strong upward trend",
+                    "quarterly_budget": "1200.00",
+                    "value_score": 5
+                },
+                "monthly_searches": "135000",
+                "keyword": "hvac service",
+                "previous_position": "0",
+                "position": "0",
+                "monthly_trends": [
+                    "0.01",
+                    "0.02",
+                    "0.02",
+                    "0.03",
+                    "0.03",
+                    "0.04",
+                    "0.04",
+                    "0.10",
+                    "0.07",
+                    "0.06",
+                    "0.54",
+                    "1.00"
+                ],
+                "search_intent": "commercial",
+                "competition": "0.480",
+                "cpc": "26.48",
+                "trend_summary": {
+                    "lowest_month": 0.01,
+                    "trend_strength": 0.99,
+                    "peak_month": 1.0,
+                    "description": "Explosive growth - high opportunity",
+                    "category": "exploding",
+                    "direction": "accelerating",
+                    "strength": "Very High",
+                    "average_trend": 0.16333333333333333
+                },
+                "number_of_results": "456000000",
+                "current_trend": 1.0
+            },
+            {
+                "budget_estimate": {
+                    "yearly_budget": "4800.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "7560.04",
+                        "current_traffic": "0.00",
+                        "position_1_traffic_opportunity": "7560.04",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "0.00%",
+                        "incremental_traffic_cost": "95861.31"
+                    },
+                    "monthly_budget": "400.00",
+                    "cost_per_acquisition": "0.05",
+                    "value_description": "Premium Value",
+                    "recommendation": "High budget keyword - monitor ROI closely",
+                    "quarterly_budget": "1200.00",
+                    "value_score": 5
+                },
+                "monthly_searches": "33100",
+                "keyword": "air conditioning",
+                "previous_position": "0",
+                "position": "0",
+                "monthly_trends": [
+                    "0.20",
+                    "0.24",
+                    "0.30",
+                    "0.20",
+                    "0.20",
+                    "0.30",
+                    "0.36",
+                    "0.45",
+                    "0.36",
+                    "0.30",
+                    "0.24",
+                    "0.20"
+                ],
+                "search_intent": "commercial",
+                "competition": "0.550",
+                "cpc": "12.68",
+                "trend_summary": {
+                    "lowest_month": 0.2,
+                    "trend_strength": 0.25,
+                    "peak_month": 0.45,
+                    "description": "Stable search volume - reliable",
+                    "category": "stable",
+                    "direction": "stable",
+                    "strength": "Low",
+                    "average_trend": 0.2791666666666666
+                },
+                "number_of_results": "5720000000",
+                "current_trend": 0.2
+            },
+            {
+                "budget_estimate": {
+                    "yearly_budget": "4800.00",
+                    "incremental_traffic_metrics": {
+                        "incremental_traffic_opportunity": "25124.00",
+                        "current_traffic": "0.00",
+                        "position_1_traffic_opportunity": "25124.00",
+                        "position_1_ctr": "22.84%",
+                        "current_position_ctr": "0.00%",
+                        "incremental_traffic_cost": "885118.52"
+                    },
+                    "monthly_budget": "400.00",
+                    "cost_per_acquisition": "0.02",
+                    "value_description": "Premium Value",
+                    "recommendation": "High budget keyword - monitor ROI closely",
+                    "quarterly_budget": "1200.00",
+                    "value_score": 5
+                },
+                "monthly_searches": "110000",
+                "keyword": "air conditioning repair",
+                "previous_position": "909",
+                "position": "296",
+                "monthly_trends": [
+                    "0.07",
+                    "0.45",
+                    "0.54",
+                    "0.54",
+                    "0.45",
+                    "0.54",
+                    "0.54",
+                    "1.00",
+                    "0.82",
+                    "0.54",
+                    "0.45",
+                    "0.30"
+                ],
+                "search_intent": "commercial",
+                "competition": "0.120",
+                "cpc": "35.23",
+                "trend_summary": {
+                    "lowest_month": 0.07,
+                    "trend_strength": 0.9299999999999999,
+                    "peak_month": 1.0,
+                    "description": "Stable search volume - reliable",
+                    "category": "stable",
+                    "direction": "accelerating",
+                    "strength": "Very High",
+                    "average_trend": 0.5200000000000001
+                },
+                "number_of_results": "965000000",
+                "current_trend": 0.3
+            }
+        ]
     },
-    "debug_info": {}
-  },
-  "messages": [
-    "Budget estimate generated successfully."
-  ],
-  "pagination": {
-    "totalPages": 1,
-    "maxRows": 0,
-    "offset": 0,
-    "page": 1,
-    "totalRecords": 5
-  },
-  "error": false
+    "messages": [
+        "Budget estimate generated successfully."
+    ],
+    "pagination": {
+        "maxRows": 0,
+        "totalPages": 1,
+        "offset": 0,
+        "page": 1,
+        "totalRecords": 8
+    },
+    "error": false
 }
 ```
 
