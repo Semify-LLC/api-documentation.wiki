@@ -41,7 +41,6 @@ curl -X POST \
       "business_name": "Example Co"
     },
     "linked_in": { "url": "https://www.linkedin.com/in/janedoe" },
-    "linkedin_url": "https://www.linkedin.com/in/janedoe",
     "link_image": "https://example.com/photo.jpg",
     "credentials": "Certified Example",
     "experience_history": "10 years in SEO"
