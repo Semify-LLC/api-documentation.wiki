@@ -9,6 +9,7 @@
   - [Retrieval Endpoints](https://github.com/Semify-LLC/api-documentation/wiki/Accounts-Getters)
 - [Campaigns](https://github.com/Semify-LLC/api-documentation/wiki/Campaigns)
 - [Products / Service Plans](https://github.com/Semify-LLC/api-documentation/wiki/Products)
+- [Authorship Intake](https://github.com/Semify-LLC/api-documentation/wiki/Authorship-Intake)
 - [Reports & Data Retrieval](https://github.com/Semify-LLC/api-documentation/wiki/Reports)
 - [Password Locker (IAM Credentials)](https://github.com/Semify-LLC/api-documentation/wiki/IAM)
 - [Secure Password Encryption](https://github.com/Semify-LLC/api-documentation/wiki/Secure-Password-Encryption)
