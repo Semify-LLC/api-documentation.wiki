@@ -279,9 +279,9 @@ curl -H "Authorization: Bearer $TOKEN" \
     {
       "task_id": 1001,
       "camp_id": 54321,
-      "task_name": "LR3 Authorship",
+      "task_name": "Content - Website Authorship Page",
       "task_type_id": 136,
-      "task_type_name": "LR3 Authorship",
+      "task_type_name": "Authorship",
       "camp_name": "Example Campaign",
       "account_id": 12345,
       "status": "Scheduled",
